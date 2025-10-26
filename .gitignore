@@ -1,0 +1,29 @@
+# R Environment
+.Rhistory
+.Rapp.history
+*.Rproj.user/
+.Ruserdata
+
+# Renv
+renv/local/
+renv/python/
+
+# Output directories
+output/plots/
+output/metrics/
+
+# OS files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+.RData
+.Rhistory
